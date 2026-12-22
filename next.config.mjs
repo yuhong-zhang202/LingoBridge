@@ -27,6 +27,7 @@ const __dirname = path.dirname(fileURLToPath(import.meta.url));
 function resolveBuildCommit() {
   const fromEnv =
     process.env.BUILD_COMMIT ||
+    process.env.RAILWAY_GIT_COMMIT_SHA ||
     process.env.ZEABUR_GIT_COMMIT_SHA ||
     process.env.GIT_COMMIT_SHA ||
     process.env.SOURCE_COMMIT;
